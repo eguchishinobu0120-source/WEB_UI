@@ -1,0 +1,75 @@
+:root {
+  --color-primary: #FF9AA2;
+  --color-primary-hover: #FF808A;
+  --color-secondary: #B5EAD7;
+  --color-accent: #C7CEEA;
+  --color-text: #5D5D5D;
+  --color-bg: #FFF9F9;
+  --color-white: #FFFFFF;
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px rgba(255, 154, 162, 0.2);
+  
+  font-family: 'M PLUS Rounded 1c', system-ui, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--color-text);
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(356,86%,84%,0.4) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(177,66%,87%,0.4) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(252,50%,85%,0.4) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(340,100%,76%,0.2) 0px, transparent 50%);
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  color: #4A4A4A;
+  margin-top: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+input, select {
+  font-family: inherit;
+}
+
+/* Custom Scrollbar for a polished feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
